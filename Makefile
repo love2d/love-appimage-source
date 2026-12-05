@@ -15,7 +15,7 @@ LOVE_REPOSITORY := https://github.com/love2d/love
 
 # Project branches (for git-based projects)
 LOVE_BRANCH := main
-SDL3_BRANCH := release-3.4.10
+SDL3_BRANCH := release-3.4.22
 LUAJIT_BRANCH := v2.1
 OPENAL_BRANCH := 1.24.3
 ZLIB_BRANCH := v1.3
